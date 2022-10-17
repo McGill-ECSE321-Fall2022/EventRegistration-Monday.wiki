@@ -1,5 +1,10 @@
 _NOTE_: This is only a _brief_ summary of what was covered in tutorial 5. More detailed notes will be posted soon for all the tutorials.
 
+# Testing
+To run the tests, go to the `EventRegistration-Backend` folder and run `/gradlew clean test`.
+
+You need to have a local PostgreSQL database already set up. Check that the username, password, and database name `application.properties` match the ones you chose when setting up your local database.
+
 # Debugging
 ## Setup
 I _highly_ recommend enabling full stack traces for failed tests. This will provide you with much more useful error messages. Add the following snippet to the `test` task in `build.gradle`:
